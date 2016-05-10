@@ -29,3 +29,7 @@ mysql>GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' WITH GRANT OPTION
 mysql>FLUSH PRIVILEGES
 //退出MySQL服务器
 mysql>EXIT
+
+
+
+# git资料   http://www.yiibai.com/git/
